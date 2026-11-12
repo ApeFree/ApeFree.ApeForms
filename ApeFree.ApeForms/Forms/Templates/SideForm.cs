@@ -99,7 +99,10 @@ namespace ApeFree.ApeForms.Forms.Templates
             }
         }
 
-        public void Show()
+        /// <summary>
+        /// 显示侧边栏窗体
+        /// </summary>
+        public new void Show()
         {
             if (!Visible)
             {
@@ -117,7 +120,10 @@ namespace ApeFree.ApeForms.Forms.Templates
             }
         }
 
-        public void Hide()
+        /// <summary>
+        /// 隐藏侧边栏窗体
+        /// </summary>
+        public new void Hide()
         {
             if (Visible)
             {
@@ -133,9 +139,9 @@ namespace ApeFree.ApeForms.Forms.Templates
             /// </summary>
             public byte MovingRate { get; set; } = 5;
 
-            /// <summary>
-            /// 侧边栏宽度
-            /// </summary>
+            // /// <summary>
+            // /// 侧边栏宽度
+            // /// </summary>
             // public int SideWidth { get; set; } = 300;
 
             /// <summary>

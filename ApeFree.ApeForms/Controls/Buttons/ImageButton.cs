@@ -62,7 +62,7 @@ namespace ApeFree.ApeForms.Controls.Buttons
         private bool usePureColor = true;
 
         /// <summary>
-        //按钮状态图集
+        /// 按钮状态图集
         /// </summary>
         private ButtonStyles styles;
 

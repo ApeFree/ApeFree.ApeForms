@@ -103,7 +103,7 @@ namespace System.Drawing
 
                 return bmps;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 throw;
             }

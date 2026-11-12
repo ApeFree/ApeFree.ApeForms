@@ -10,7 +10,6 @@ using ApeFree.ApeForms.Controls.TextBoxes;
 using ApeFree.ApeForms.Controls.TitleBars;
 using ApeFree.ApeForms.Controls.Views;
 using ApeFree.ApeForms.Utils;
-using ApeFree.ApeForms.Utils;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;

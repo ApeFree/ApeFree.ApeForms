@@ -10,7 +10,7 @@ namespace System.Windows.Forms
     public static class DataGridViewExtensions
     {
         /// <summary>
-        /// 通过表格内数据生成List<Dictionary<string, object>>格式的表数据
+        /// 通过表格内数据生成 List&lt;Dictionary&lt;string, object&gt;&gt; 格式的表数据
         /// </summary>
         /// <param name="dgv"></param>
         /// <returns></returns>
@@ -64,10 +64,10 @@ namespace System.Windows.Forms
             return sb.ToString();
         }
 
-        /// <summary>
-        /// 用Json数组为DataGridView填充数据
-        /// </summary>
-        /// <param name="jarr">JArray格式数据</param>
+        // <summary>
+        // 用Json数组为DataGridView填充数据
+        // </summary>
+        // <param name="jarr">JArray格式数据</param>
         //public static void LoadDataFromJArray(this DataGridView dgv, JArray jarr)
         //{
         //    // 检查数据是否为空

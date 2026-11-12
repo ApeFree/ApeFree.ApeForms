@@ -48,9 +48,7 @@ namespace System.Windows.Forms
                     return new Point(-1, -1);
             }
 
-            /// <summary>
-            /// 处理Normal模式的坐标转换
-            /// </summary>
+            // 处理Normal模式的坐标转换
             Point GetNormalModeCoordinate(Point mousePos, Size imageSize, Size controlSize, Point autoScrollPos)
             {
                 // 在Normal模式下，图像从(0,0)开始显示，可能被裁剪或带有滚动条
@@ -64,9 +62,7 @@ namespace System.Windows.Forms
                 return new Point(-1, -1);
             }
 
-            /// <summary>
-            /// 处理StretchImage模式的坐标转换
-            /// </summary>
+            // 处理StretchImage模式的坐标转换
             Point GetStretchModeCoordinate(Point mousePos, Size imageSize, Size controlSize)
             {
                 // 在Stretch模式下，图像被拉伸填充整个控件
@@ -83,9 +79,7 @@ namespace System.Windows.Forms
                 return new Point(x, y);
             }
 
-            /// <summary>
-            /// 处理Zoom模式的坐标转换
-            /// </summary>
+            // 处理Zoom模式的坐标转换
             Point GetZoomModeCoordinate(Point mousePos, Size imageSize, Size controlSize)
             {
                 // 计算保持宽高比的缩放比例
@@ -116,9 +110,7 @@ namespace System.Windows.Forms
                 return new Point(imageX, imageY);
             }
 
-            /// <summary>
-            /// 处理CenterImage模式的坐标转换
-            /// </summary>
+            // 处理CenterImage模式的坐标转换
             Point GetCenterModeCoordinate(Point mousePos, Size imageSize, Size controlSize)
             {
                 // 在Center模式下，图像居中显示，但不缩放

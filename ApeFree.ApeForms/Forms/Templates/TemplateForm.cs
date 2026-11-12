@@ -271,9 +271,9 @@ namespace ApeFree.ApeForms.Forms.Templates
             {
                 throw new IndexOutOfRangeException($"未配置{level + 1}级菜单的颜色", ex);
             }
-            catch (IndexOutOfRangeException ex)
+            catch (IndexOutOfRangeException)
             {
-                throw ex;
+                throw;
             }
         }
 

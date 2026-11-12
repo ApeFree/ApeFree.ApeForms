@@ -30,6 +30,7 @@ namespace System.Windows.Forms
         /// </summary>
         /// <param name="menu"></param>
         /// <param name="msp"></param>
+        /// <param name="fliter">过滤器</param>
         public static void SetProperties(this ToolStrip menu, ToolStripProperties msp, PropertiesFliter fliter = null)
         {
             fliter = fliter ?? PropertiesFliter.DefaultToolStripPropertiesFliter;
@@ -84,6 +85,7 @@ namespace System.Windows.Forms
         /// </summary>
         /// <param name="item">菜单下的子菜单项</param>
         /// <param name="msp">菜单的属性</param>
+        /// <param name="fliter">过滤器</param>
         private static void SetProperties(ToolStripItem item, ToolStripProperties msp, PropertiesFliter fliter)
         {
             fliter = fliter ?? PropertiesFliter.DefaultToolStripPropertiesFliter;

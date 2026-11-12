@@ -175,7 +175,7 @@ namespace ApeFree.ApeForms.Forms.Notifications
                 OnLoad(args);
                 OnShown(args);
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 //Debug.WriteLine(ex);
             }

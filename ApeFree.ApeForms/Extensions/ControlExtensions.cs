@@ -212,8 +212,9 @@ namespace System.Windows.Forms
         /// <summary>
         /// 反射调用事件
         /// </summary>
-        /// <param name="control"></param>
-        /// <param name="eventName"></param>
+        /// <param name="control">目标控件</param>
+        /// <param name="eventName">事件名称</param>
+        /// <param name="e">事件参数</param>
         /// <returns></returns>
         public static bool CallControlEvent(this Control control, string eventName, EventArgs e = null)
         {

@@ -52,6 +52,7 @@ namespace ApeFree.ApeForms.Forms.Notifications
         /// <param name="content">消息内容</param>
         /// <param name="delay">消息提示时长</param>
         /// <param name="context">当前处于焦点的控件</param>
+        /// <param name="mode">提示模式</param>
         public static void Show(string content, int delay = 2000, Control context = null, ToastMode mode = ToastMode.Queue)
         {
             ContextControl = context = context ?? Form.ActiveForm;

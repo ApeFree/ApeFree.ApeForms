@@ -182,6 +182,7 @@ namespace ApeFree.ApeForms.Controls.Containers
             }
 
             panel.LocationGradualChange(new Point(targetLeft, panel.Top), (byte)Rate);
+            PageChanged?.Invoke(this, new PageChangedEventArgs(pageIndex));
         }
 
         public void NextPage()

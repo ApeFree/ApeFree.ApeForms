@@ -238,24 +238,24 @@ namespace ApeFree.ApeForms.Controls.Views
         /// <summary>
         /// 打开选中文件的快捷菜单
         /// </summary>
-        /// <param name="contextItem"></param>
+        /// <param name="cmsMenu">快捷菜单</param>
+        /// <param name="contextItem">上下文项</param>
         protected virtual void OpenFileContextMenu(ContextMenuStrip cmsMenu, object contextItem) { }
 
         /// <summary>
         /// 打开选文件夹的快捷菜单
         /// </summary>
-        /// <param name="cmsMenu"></param>
-        /// <param name="di"></param>
+        /// <param name="cmsMenu">快捷菜单</param>
+        /// <param name="contextItem">上下文项</param>
         protected virtual void OpenFolderContextMenu(ContextMenuStrip cmsMenu, object contextItem) { }
 
         /// <summary>
         /// 当文件项被鼠标双击
         /// </summary>
-        /// <param name="dir"></param>
-        /// <param name="item"></param>
-        /// <param name="hitTest"></param>
+        /// <param name="dir">目录路径</param>
+        /// <param name="contextItem">上下文项</param>
+        /// <param name="hitTest">命中测试信息</param>
         protected virtual void OnFileItemDoubleClicked(string dir, object contextItem, ListViewHitTestInfo hitTest) { }
-
         /// <summary>
         /// 打开文件夹
         /// </summary>

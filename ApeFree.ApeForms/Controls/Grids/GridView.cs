@@ -998,8 +998,9 @@ namespace ApeFree.ApeForms.Controls.Grids
         /// <summary>
         /// 在矩形区域内填充颜色
         /// </summary>
-        /// <param name="backColor"></param>
-        /// <param name="cellArea"></param>
+        /// <param name="g">绘图图面</param>
+        /// <param name="backColor">背景颜色</param>
+        /// <param name="cellArea">单元格区域</param>
         private void FillRectangleColor(Graphics g, Color? backColor, Rectangle cellArea)
         {
             // 绘制背景颜色

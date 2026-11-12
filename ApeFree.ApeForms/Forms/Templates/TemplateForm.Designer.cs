@@ -96,8 +96,6 @@ namespace ApeFree.ApeForms.Forms.Templates
             // 
             // slideTabControl
             // 
-            slideTabControl.CloseAllPagesOptionText = "Close all";
-            slideTabControl.ClosePageOptionText = "Close";
             slideTabControl.Dock = System.Windows.Forms.DockStyle.Fill;
             slideTabControl.Location = new System.Drawing.Point(0, 0);
             slideTabControl.Margin = new System.Windows.Forms.Padding(5, 6, 5, 6);
