@@ -5,7 +5,7 @@
 
 **ApeFree.ApeForms** 是一套功能强大、现代化、开箱即用的 **Windows Forms (WinForms)** UI 增强组件库与扩展工具集。致力于为工业自动化、上位机系统、测试测量工具及桌面生产力应用提供扁平现代（Metro/Flat）风格的高颜值控件、强大易用的对话框与气泡通知体系，以及模块化嵌套窗体模板。
 
-本项目已完成重构合并（版本号 `1.0.2.1-alpha260907`），完全遵循 .NET 命名与设计规范，支持跨框架多目标编译与高 DPI 渲染。
+本项目已完成重构合并（版本号 `1.1.0.0-alpha61112`），完全遵循 .NET 命名与设计规范，支持跨框架多目标编译与高 DPI 渲染。
 
 ---
 
@@ -35,7 +35,7 @@
   - `SideForm`：侧边抽屉式浮动窗体
   - `FramelessForm`：Cake2D 渲染引擎驱动的现代无边框窗体
 - 🔄 **广泛的运行时兼容**：
-  - 全面支持 `.NET Framework 4.5.2 / 4.6.1+` 以及现代 `.NET 8.0 / 10.0-windows`。
+  - 全面支持 `.NET Framework 4.5.2 / 4.6.1` 以及现代 `.NET 8.0-windows`。
 
 ---
 
@@ -44,10 +44,16 @@
 通过 .NET CLI 命令行安装：
 
 ```bash
-dotnet add package ApeFree.ApeForms
+dotnet add package ApeFree.ApeForms --version 1.1.0-alpha61112
 ```
 
-或在 Visual Studio 的 NuGet 包管理器中搜索 `ApeFree.ApeForms` 进行安装。
+或在项目文件（`.csproj`）中添加引用：
+
+```xml
+<PackageReference Include="ApeFree.ApeForms" Version="1.1.0-alpha61112" />
+```
+
+或在 Visual Studio 的 NuGet 包管理器中搜索 `ApeFree.ApeForms`（勾选“包括预发行版”）进行安装。
 
 ---
 
@@ -72,10 +78,10 @@ var btn = new SimpleButton
 };
 
 // 2. 创建状态卡片
-var card = new SimpleCard
+var card = new CardView
 {
     Title = "设备运行状态",
-    Description = "PLC 通信正常，当前节拍 120ms"
+    Content = "PLC 通信正常，当前节拍 120ms"
 };
 ```
 
@@ -92,6 +98,7 @@ Toast.Show("参数配置已成功保存！", 2000);
 
 ```csharp
 using System;
+using ApeFree.ApeDialogs.Core;
 using ApeFree.ApeDialogs.Settings;
 using ApeFree.ApeForms.Forms.Dialogs;
 
@@ -109,7 +116,7 @@ var dialog = provider.CreateInputDialog(new InputDialogSettings
 });
 
 var result = dialog.Show();
-if (!result.IsCanceled)
+if (result.IsConfirmed)
 {
     Console.WriteLine($"用户输入：{result.Value}");
 }
@@ -126,12 +133,12 @@ if (!result.IsCanceled)
 
 ## 🧩 扩展生态
 
-| 包名 | 说明 |
-| :--- | :--- |
-| **`ApeFree.ApeDialogs`** | 跨平台 Dialog 对话框标准契约层 |
-| **`ApeFree.Cake2D`** | 轻量级图层化 2D 绘图与交互引擎 |
-| **`ApeFree.Cake2D.Gdi`** | Cake2D GDI+ 绘图渲染器适配库 |
-| **`STTech.CodePlus`** | 通用工具与基础代码增强扩展库 |
+| 包名 | 当前依赖版本 | 说明 |
+| :--- | :--- | :--- |
+| **`ApeFree.ApeDialogs`** | `1.1.0-alpha61112` | 跨平台 Dialog 对话框标准契约层（含原子状态机、表单内置校验与本地化支持） |
+| **`ApeFree.Cake2D`** | `1.1.0-alpha61112` | 轻量级图层化 2D 绘图与交互引擎（含树状事件冒泡、中空穿透命中与矩阵缓存） |
+| **`ApeFree.Cake2D.Gdi`** | `1.1.0-alpha61112` | Cake2D GDI+ 绘图渲染器适配库（内置 Pen/Brush/Font 静态资源池） |
+| **`STTech.CodePlus`** | `1.8.0` | 通用工具与基础代码增强扩展库 |
 
 ---
 
